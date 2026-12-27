@@ -1,11 +1,11 @@
 {
     "name": "hanreihighlight",
     "displayName": "HanreiHighlight",
-    "description": "判例その他テキストデータのハイライト",
-    "version": "1.0.1",
+    "description": "判例その他テキストデータのハイライトとアウトライン表示",
+    "version": "1.1.0",
     "publisher": "miyawaki",
     "repository": {
-		"type": "git",
+        "type": "git",
         "url": "https://github.com/m-miyawaki/hanreihighlight.git"
     },
     "bugs": {
@@ -23,16 +23,38 @@
         "判例"
     ],
     "contributes": {
-        "languages": [{
-            "id": "plaintext",
-            "aliases": ["Plain Text", "plaintext"],
-            "extensions": [".txt"],
-            "configuration": "./language-configuration.json"
-        }],
-        "grammars": [{
-            "language": "plaintext",
-            "scopeName": "source.ts.hanrei",
-            "path": "./syntaxes/plaintext.tmLanguage.json"
-        }]
+        "languages": [
+            {
+                "id": "plaintext",
+                "aliases": [
+                    "Plain Text",
+                    "plaintext"
+                ],
+                "extensions": [
+                    ".txt"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "plaintext",
+                "scopeName": "source.ts.hanrei",
+                "path": "./syntaxes/plaintext.tmLanguage.json"
+            }
+        ]
+    },
+    "main": "./src/extension.js",
+    "activationEvents": [
+        "onLanguage:plaintext"
+    ],
+    "capabilities": {
+        "untrustedWorkspaces": {
+            "supported": true
+        },
+        "virtualWorkspaces": true
+    },
+    "scripts": {
+        "test": "node --test test/*.test.js"
     }
 }

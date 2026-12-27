@@ -1,4 +1,7 @@
 .vscode/**
-.vscode-test/**
 .gitignore
-vsc-extension-quickstart.md
+test/**
+node_modules/**
+*.vsix
+**/.DS_Store
+imgs/img2.png
