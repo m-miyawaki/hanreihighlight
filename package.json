@@ -2,7 +2,7 @@
     "name": "hanreihighlight",
     "displayName": "HanreiHighlight",
     "description": "判例その他テキストデータのハイライトとアウトライン表示",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "publisher": "miyawaki",
     "repository": {
         "type": "git",
